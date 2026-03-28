@@ -1,0 +1,237 @@
+{
+
+  "upload_old_cars": "Upload Dairy",
+  "agent_searched_data": "Agent Searched Data",
+  "verified_cars": "Verified Cars",
+  "search_cars": "Search Cars",
+  "matched_cars": "Match Dairy",
+  "account": "Account",
+  "dashboard": "Dashboard",
+  "home": "Home",
+  "language": "Change Language",
+  "welcome": "Welcome",
+  "select_language": "Select Language",
+  "upload_records": "Upload Records",
+  "upload_cars_title": "Upload Car Search Records",
+  "agent_searched_data_title": "Agent Car Search History",
+  "verified_cars_title": "Verified Cars",
+  "search_cars_title": "Search Cars",
+  "matched_cars_title": "Matched Cars",
+  "matched_car_details_title": "Matched Car Details",
+  "agent_dashboard_title": "Agent Dashboard",
+  "account_title": "Account",
+  "profile_title": "Profile Screen",
+  "notifications_title": "Notifications",
+  "terms_title": "Terms & Conditions",
+  "logout": "Logout",
+
+  "search": "Search",
+  "reset": "Reset",
+  "s_no": "S.No",
+  "registration_no": "Registration No",
+  "gps_location": "GPS Location",
+  "location_details": "Location Details",
+  "notes": "Notes",
+  "searched_at": "Searched At",
+  "no_data_available": "No Data Available",
+  "no_matching_results": "No matching results",
+  "batch_no": "Batch No",
+  "bank_name": "Bank Name",
+  "status": "Status",
+  "updated_at": "Updated At",
+
+  "search_by_reg": "Search by Registration Number",
+  "remarks": "Remarks/Notes",
+  "add": "Add",
+  "search_results": "Successful Search",
+  "last_three_searched_cars": "History",
+  "reg_no": "Registration Number",
+  "car_make": "Car Make",
+  "car_model": "Car Model",
+  "update": "Update",
+  "created": "Created",
+  "update_car_information": "Update Car Information",
+  "save": "Save",
+  "upload_photo": "Upload Photo",
+  "car_details": "Car Details",
+  "additional_notes": "Additional Notes",
+
+
+
+
+
+
+
+  "paid_account": "Paid Account",
+  "expired_on": "Expired on",
+  "expires_on": "Expires on",
+  "renew_now": "Renew now to continue enjoying uninterrupted service. Thank you.",
+  "your_plan_expired_on": "Your plan expired on",
+  "you_are_in_grace_period_for_14_days": "You are in grace period for 14 days",
+  "sudhah_tarik": "Sudah Tarik",
+  "got_sticker_others": "Got Sticker / Others",
+
+  "edit_profile": "Edit Profile",
+  "change_password": "Change Password",
+  "terms_conditions": "Terms & Conditions",
+ "terms_mainfinal": "Terms & Conditions for Repo Recovery - Agent Subscription Service",
+  "notifications": "Notifications",
+  "logout_confirmation": "Are you sure you want to logout?",
+
+
+  "name": "Name",
+  "email": "Email",
+  "mobile": "Mobile",
+  "address": "Address",
+  "joining_date": "Joining Date",
+  "update_password": "Update Password",
+  "current_password": "Current Password",
+  "new_password": "New Password",
+  "confirm_password": "Confirm Password",
+  "cancel": "Cancel",
+
+  "unread_notifications": "unread notifications",
+  "unread": "Unread",
+  "all": "All",
+  "mark_all_as_read": "Mark All Read",
+  "mark_as_read": "Mark Read",
+  "total_notifications": "total notifications",
+  "batch": "Batch",
+  "read": "Read",
+  "total": "Total",
+  "searches": "searches",
+  "search_history": "Search History",
+  "reg_num": "Reg No",
+  "location": "Location",
+  "valid_until": "Valid until",
+  "plan_message1": "Your Account Valid until",
+  "plan_message2": "Please renew it before it expires and for uninterrupted Services. Thank You.",
+  "offline_searched_cars": "Offline Searched Cars",
+  "searched_on": "Searched on",
+
+
+  "welcome_back": "Welcome back",
+  "last_updated": "Last updated",
+  "refresh_data": "Refresh Data",
+  "account_status": "Account Status",
+  "plan_expiring_soon": "Plan Expiring Soon",
+  "statistics": "Statistics",
+  "additional_info": "Additional Information",
+  "device_id": "Device ID",
+  "user_id": "User ID",
+  "days_left": "Days Left",
+  "loading_data": "Loading dashboard data..." ,
+
+  "account_summary": "Account Summary",
+  "member_since": "Member Since",
+  "last_login": "Last Login",
+  "account_settings": "Account Settings",
+  "manage_your_account_settings": "Manage your account settings",
+  "update_your_personal_information": "Update your personal information",
+  "read_our_terms_and_conditions": "Read our terms and conditions",
+  "manage_notification_settings": "Manage notification settings",
+  "help_support": "Help & Support",
+  "get_help_and_support": "Get help and support",
+  "secure_logout": "Secure Logout",
+  "logout_from_all_devices": "Logout from this device",
+  "logout_confirmation_message": "Are you sure you want to logout?",
+  "logout_warning": "You will need to login again to access your account.",
+  "need_help": "Need help? Here's how to reach us:",
+  "email_support": "Email Support",
+  "phone_support": "Phone Support",
+  "live_chat": "Live Chat",
+  "available_24_7": "Available 24/7",
+  "close": "Close",
+
+  "loading_profile": "Loading profile...",
+  "personal_information": "Personal Information",
+  "manage_your_profile_information": "Manage your profile information",
+  "hide_password_change": "Hide Password Change",
+  "password_change_instructions": "Enter your new password below. Make sure it's strong and secure.",
+  "enter_new_password": "Enter new password",
+  "confirm_new_password": "Confirm new password",
+  "password_requirements": "Password Requirements",
+  "password_min_length": "Password must be at least 6 characters long",
+  "error": "Error",
+  "ok": "OK",
+  "retry": "Retry",
+  "no_profile_data": "No profile data available",
+
+  "notification_marked_as_read": "Notification marked as read!",
+  "notifications_marked_as_read": "notifications marked as read!",
+  "failed_to_mark_as_read": "Failed to mark as read",
+  "no_unread_notifications": "No unread notifications",
+  "youre_all_caught_up": "You're all caught up!",
+  "you_dont_have_any_notifications_yet": "You don't have any notifications yet",
+  "loading_unread_notifications": "Loading unread notifications...",
+  "loading_all_notifications": "Loading all notifications...",
+  "refresh_notifications": "Refresh notifications",
+  "notification_summary": "Notification Summary",
+  "quick_actions": "Quick Actions",
+  "refresh": "Refresh",
+  "filter_by": "Filter By",
+  "all_notifications": "All Notifications",
+  "search_notifications": "Search notifications",
+  "most_recent": "Most Recent",
+  "oldest_first": "Oldest First",
+  "outstanding": "Date",
+  "b_no": "B No",
+
+
+
+
+  "terms_mainfinalfinal": "Terms & Conditions for Repo Recovery – Agent Subscription Service",
+
+  "terms": [
+    {
+      "heading": "Use of Service",
+      "points": [
+        "This platform provides subscribed agents access to a database indicating whether a vehicle is due for payment to a bank or financial institution.",
+        "The service is intended solely for informational purposes to assist agents in making informed decisions.",
+        "Agents must not use the data for unlawful activities, harassment, or unauthorized resale."
+      ]
+    },
+    {
+      "heading": "Account Responsibilities",
+      "points": [
+        "Agents must register with accurate personal and business details.",
+        "Each account is non-transferable and must be used solely by the registered agent.",
+        "Agents are responsible for maintaining the confidentiality of their login credentials and for all activities under their account."
+      ]
+    },
+    {
+      "heading": "Payment Terms",
+      "points": [
+        "Access to the vehicle status database is granted only upon successful payment of the subscription fee.",
+        "Subscription fees are non-refundable once access is granted, regardless of whether the vehicle data is found or not.",
+        "Each subscription is valid until the 4th of every month at 11:59 PM. Agents must renew their subscription before or on the expiry date to maintain uninterrupted access.",
+        "The platform reserves the right to revise pricing or introduce new tiers with prior notice."
+      ]
+    },
+    {
+      "heading": "Limitation of Liability",
+      "points": [
+        "The platform does not guarantee the completeness or accuracy of vehicle data at all times.",
+        "The service is provided “as is” without warranties of any kind, express or implied.",
+        "The platform shall not be liable for any direct, indirect, or consequential losses arising from the use or inability to use the service."
+      ]
+    },
+    {
+      "heading": "Termination",
+      "points": [
+        "Agents may terminate their subscription at any time; however, no refunds will be issued for unused periods.",
+        "The platform reserves the right to suspend or terminate accounts found in violation of these terms or engaged in fraudulent activity.",
+        "Upon termination, access to the database will be revoked immediately."
+      ]
+    },
+    {
+      "heading": "Changes to Terms",
+      "points": [
+        "These Terms & Conditions may be updated periodically to reflect changes in service, legal requirements, or operational policies.",
+        "Continued use of the service after changes implies acceptance of the revised terms.",
+        "Agents are encouraged to review the Terms & Conditions regularly."
+      ]
+    }
+  ]
+}
+

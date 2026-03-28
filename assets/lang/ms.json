@@ -1,0 +1,227 @@
+{
+  "upload_old_cars": "Muat Naik Produk Tenusu",
+  "agent_searched_data": "Data Carian Ejen",
+  "verified_cars": "Kereta Disahkan",
+  "search_cars": "Cari Kereta",
+  "matched_cars": "Cari Dairy",
+  "account": "Akaun",
+  "dashboard": "Papan Pemuka",
+  "home": "Laman Utama",
+  "language": "Tukar Bahasa",
+  "welcome": "Selamat Datang",
+  "select_language": "Pilih Bahasa",
+  "upload_records": "Muat Naik Rekod",
+  "upload_cars_title": "Muat Naik Rekod Carian Kereta",
+  "agent_searched_data_title": "Sejarah Carian Kereta Ejen",
+  "verified_cars_title": "Kereta Disahkan",
+  "search_cars_title": "Cari Kereta",
+  "matched_cars_title": "Kereta Padanan",
+  "matched_car_details_title": "Butiran Kereta Terpadan",
+  "agent_dashboard_title": "Papan Pemuka Ejen",
+  "account_title": "Akaun",
+  "profile_title": "Skrin Profil",
+  "notifications_title": "Notifikasi",
+  "terms_title": "Terma & Syarat",
+  "logout": "Log Keluar",
+
+  "search": "Cari",
+  "reset": "Set Semula",
+  "s_no": "No. Siri",
+  "registration_no": "No. Pendaftaran",
+  "gps_location": "Lokasi GPS",
+  "location_details": "Butiran Lokasi",
+  "notes": "Nota",
+  "searched_at": "Dicari Pada",
+  "no_data_available": "Tiada Data",
+  "no_matching_results": "Tiada keputusan sepadan",
+  "batch_no": "No. Kumpulan",
+  "bank_name": "nama bank",
+  "status": "Status",
+  "updated_at": "Dikemas Kini Pada",
+
+  "search_by_reg": "Cari Mengikut Nombor Pendaftaran",
+  "remarks": "Catatan/Nota",
+  "add": "Tambah",
+  "search_results": "Carian Berjaya",
+  "last_three_searched_cars": "Sejarah",
+  "reg_no": "Nombor Pendaftaran",
+  "car_make": "Jenama Kereta",
+  "car_model": "Model Kereta",
+  "update": "Kemas Kini",
+  "created": "Dibuat",
+  "update_car_information": "Kemas Kini Maklumat Kereta",
+  "save": "Simpan",
+  "upload_photo": "Muat Naik Gambar",
+
+  "car_details": "Butiran Kereta",
+  "additional_notes": "Nota Tambahan",
+
+  "paid_account": "Akaun Berbayar",
+  "expired_on": "Tamat Pada",
+  "expires_on": "Tamat Tempoh Pada",
+  "renew_now": "Mohon perbaharui sekarang untuk terus menikmati perkhidmatan tanpa gangguan. Terima kasih.",
+  "your_plan_expired_on": "Pelan anda tamat pada",
+  "you_are_in_grace_period_for_14_days": "Anda berada dalam tempoh tangguh selama 14 hari",
+  "sudhah_tarik": "Sudah Tarik",
+  "got_sticker_others": "Ada Sticker / Lain-lain",
+
+  "edit_profile": "Sunting Profil",
+  "change_password": "Tukar Kata Laluan",
+  "terms_conditions": "Terma & Syarat",
+  "notifications": "Notifikasi",
+  "logout_confirmation": "Adakah anda pasti ingin log keluar?",
+
+  "name": "Nama",
+  "email": "Emel",
+  "mobile": "Telefon",
+  "address": "Alamat",
+  "joining_date": "Tarikh Sertai",
+  "update_password": "Kemas Kini Kata Laluan",
+  "current_password": "Kata Laluan Semasa",
+  "new_password": "Kata Laluan Baharu",
+  "confirm_password": "Sahkan Kata Laluan",
+  "cancel": "Batal",
+
+  "unread_notifications": "notifikasi belum dibaca",
+  "unread": "Belum Dibaca",
+  "all": "Semua",
+  "mark_all_as_read": "Tanda Semua Dibaca",
+  "mark_as_read": "Tanda Dibaca",
+  "total_notifications": "jumlah notifikasi",
+  "batch": "Kumpulan",
+  "read": "Dibaca",
+  "total": "Jumlah",
+  "searches": "carian",
+  "search_history": "Sejarah Carian",
+  "reg_num": "No. Pendaftaran",
+  "location": "Lokasi",
+  "valid_until": "Sah sehingga",
+  "plan_message1": "Akaun Anda Sah sehingga",
+  "plan_message2": "Sila perbaharui sebelum tamat tempoh untuk perkhidmatan berterusan. Terima Kasih.",
+  "offline_searched_cars": "Kereta Dicari Secara Luar Talian",
+  "searched_on": "Dicari pada",
+
+  "welcome_back": "Selamat kembali",
+  "last_updated": "Terakhir dikemas kini",
+  "refresh_data": "Segarkan Data",
+  "account_status": "Status Akaun",
+  "plan_expiring_soon": "Pelan Akan Tamat Tempoh Tidak Lama Lagi",
+  "statistics": "Statistik",
+  "additional_info": "Maklumat Tambahan",
+  "device_id": "ID Peranti",
+  "user_id": "ID Pengguna",
+  "days_left": "Hari Berbaki",
+  "loading_data": "Memuatkan data papan pemuka...",
+
+
+  "account_summary": "Ringkasan Akaun",
+  "member_since": "Ahli Sejak",
+  "last_login": "Log Masuk Terakhir",
+  "account_settings": "Tetapan Akaun",
+  "manage_your_account_settings": "Urus tetapan akaun anda",
+  "update_your_personal_information": "Kemas kini maklumat peribadi anda",
+  "read_our_terms_and_conditions": "Baca terma dan syarat kami",
+  "manage_notification_settings": "Urus tetapan pemberitahuan",
+  "help_support": "Bantuan & Sokongan",
+  "get_help_and_support": "Dapatkan bantuan dan sokongan",
+  "secure_logout": "Log Keluar Selamat",
+  "logout_from_all_devices": "Log keluar dari peranti ini",
+  "logout_confirmation_message": "Adakah anda pasti ingin log keluar?",
+  "logout_warning": "Anda perlu log masuk semula untuk mengakses akaun anda.",
+  "need_help": "Perlukan bantuan? Berikut cara untuk menghubungi kami:",
+  "email_support": "Sokongan Emel",
+  "phone_support": "Sokongan Telefon",
+  "live_chat": "Sembang Langsung",
+  "available_24_7": "Tersedia 24/7",
+  "close": "Tutup",
+
+
+  "loading_profile": "Loading profile...",
+  "personal_information": "Personal Information",
+  "manage_your_profile_information": "Manage your profile information",
+  "hide_password_change": "Hide Password Change",
+  "password_change_instructions": "Enter your new password below. Make sure it's strong and secure.",
+  "enter_new_password": "Enter new password",
+  "confirm_new_password": "Confirm new password",
+  "password_requirements": "Password Requirements",
+  "password_min_length": "Password must be at least 6 characters long",
+  "error": "Error",
+  "ok": "OK",
+  "retry": "Retry",
+  "no_profile_data": "No profile data available",
+
+  "notification_marked_as_read": "Notifikasi ditanda sebagai telah dibaca!",
+  "notifications_marked_as_read": "notifikasi ditanda sebagai telah dibaca!",
+  "failed_to_mark_as_read": "Gagal menanda sebagai telah dibaca",
+  "no_unread_notifications": "Tiada notifikasi belum dibaca",
+  "youre_all_caught_up": "Semua telah dikemas kini!",
+  "you_dont_have_any_notifications_yet": "Anda belum mempunyai sebarang notifikasi",
+  "loading_unread_notifications": "Memuatkan notifikasi belum dibaca...",
+  "loading_all_notifications": "Memuatkan semua notifikasi...",
+  "refresh_notifications": "Segarkan semula notifikasi",
+  "notification_summary": "Ringkasan Notifikasi",
+  "quick_actions": "Tindakan Pantas",
+  "refresh": "Segar semula",
+  "filter_by": "Tapis Mengikut",
+  "all_notifications": "Semua Notifikasi",
+  "search_notifications": "Cari notifikasi",
+  "most_recent": "Terbaharu",
+  "oldest_first": "Paling Lama",
+  "outstanding": "tarikh",
+  "b_no": "B No",
+  
+  "terms_mainfinalfinal": "Terma & Syarat untuk Pemulihan Repo – Perkhidmatan Langganan Ejen",
+
+  "terms": [
+    {
+      "heading": "Penggunaan Perkhidmatan",
+      "points": [
+        "Platform ini menyediakan akses kepada ejen yang melanggan ke pangkalan data yang menunjukkan sama ada kenderaan perlu membuat bayaran kepada bank atau institusi kewangan.",
+        "Perkhidmatan ini bertujuan untuk maklumat sahaja bagi membantu ejen membuat keputusan yang lebih tepat.",
+        "Ejen tidak boleh menggunakan data untuk aktiviti menyalahi undang-undang, gangguan, atau penjualan semula tanpa kebenaran."
+      ]
+    },
+    {
+      "heading": "Tanggungjawab Akaun",
+      "points": [
+        "Ejen mesti mendaftar dengan butiran peribadi dan perniagaan yang tepat.",
+        "Setiap akaun tidak boleh dipindah milik dan hanya boleh digunakan oleh ejen berdaftar.",
+        "Ejen bertanggungjawab menjaga kerahsiaan maklumat log masuk serta semua aktiviti di bawah akaun mereka."
+      ]
+    },
+    {
+      "heading": "Terma Pembayaran",
+      "points": [
+        "Akses kepada pangkalan data status kenderaan hanya diberikan selepas pembayaran yuran langganan berjaya.",
+        "Yuran langganan tidak akan dikembalikan selepas akses diberikan, tanpa mengira sama ada data kenderaan ditemui atau tidak.",
+        "Setiap langganan sah sehingga hari ke-4 setiap bulan pada 11:59 malam. Ejen mesti memperbaharui langganan sebelum atau pada tarikh tamat untuk mengekalkan akses tanpa gangguan.",
+        "Platform berhak menyemak harga atau memperkenalkan pakej baharu dengan notis terlebih dahulu."
+      ]
+    },
+    {
+      "heading": "Had Liabiliti",
+      "points": [
+        "Platform tidak menjamin kelengkapan atau ketepatan data kenderaan pada setiap masa.",
+        "Perkhidmatan disediakan atas dasar “seadanya” tanpa sebarang jaminan, sama ada nyata atau tersirat.",
+        "Platform tidak bertanggungjawab terhadap sebarang kerugian langsung, tidak langsung, atau akibat daripada penggunaan atau ketidakupayaan menggunakan perkhidmatan."
+      ]
+    },
+    {
+      "heading": "Penamatan",
+      "points": [
+        "Ejen boleh menamatkan langganan pada bila-bila masa; namun tiada bayaran balik akan diberikan bagi tempoh yang tidak digunakan.",
+        "Platform berhak menggantung atau menamatkan akaun yang melanggar terma ini atau terlibat dalam aktiviti penipuan.",
+        "Selepas penamatan, akses ke pangkalan data akan ditarik balik serta-merta."
+      ]
+    },
+    {
+      "heading": "Perubahan Terma",
+      "points": [
+        "Terma & Syarat ini boleh dikemas kini dari semasa ke semasa bagi mencerminkan perubahan perkhidmatan, keperluan undang-undang, atau polisi operasi.",
+        "Penggunaan berterusan selepas perubahan bermakna penerimaan terhadap terma yang disemak.",
+        "Ejen digalakkan menyemak Terma & Syarat secara berkala."
+      ]
+    }
+  ]
+}
+
